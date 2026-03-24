@@ -1,0 +1,20 @@
+# Những thứ KHÔNG cần copy vào Docker image
+
+# Dependencies (sẽ được cài lại bằng npm install trong container)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files (dùng docker-compose để truyền biến)
+.env
+.env.local
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
